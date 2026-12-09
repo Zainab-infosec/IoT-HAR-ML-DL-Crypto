@@ -1,0 +1,3 @@
+Split,Member,Model,Label_Accuracy,Exact_Subset_Accuracy,Precision,Recall,Micro_F1,Train_Time_Sec
+Public -> Private (Cross-App),Zainab,ResNet-Tabular,0.7605,0.0016,0.5473,0.2044,0.2976,65.85
+Private Only (80/20 Local),Zainab,ResNet-Tabular,0.848,0.4099,0.7382,0.5988,0.6612,27.7
