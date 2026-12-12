@@ -1,16 +1,16 @@
 # IoT Human Activity Recognition (HAR) — ML, DL & Crypto
 
 **Student:** Zainab Afzal  
-**Module:** CYS6002-20 — Securing the Internet of Things  
+**Module:** CYS6002-20 - Securing the Internet of Things  
 **Kaggle Notebook:** [View Live Notebook on Kaggle](https://www.kaggle.com/code/zaynaabafzal/iot-har-ml-dl-zainab)  
 **Assigned Classical ML Model:** Logistic Regression (`logistic_regression`)  
-**Assigned Experimental Scenario:** Scenario 4 — Cross-User Evaluation (Leave-One-Teammate-Out)  
-**Assigned Deep Learning Model:** ResNet-Tabular (`resnet_tabular`) — Scenario 5
+**Assigned Experimental Scenario:** Scenario 4 - Cross-User Evaluation (Leave-One-Teammate-Out)  
+**Assigned Deep Learning Model:** ResNet-Tabular (`resnet_tabular`) - Scenario 5
 
 ## Repository Structure
-- `01_Data_Processing/` — Sensor Logger ZIP-to-CSV preprocessing (`code.py`), dataset consolidation (`merge_master.py`), cleaned activity CSVs, and `Zainab_Private_Dataset.csv`.
-- `02_ML_Testing/` — Stage 1 baseline evaluation (`run_team_model_stage1.py`), Scenario 4 Cross-User LOUO experiments (`run_scenario4_zainab.py`), private dataset, and evaluation outputs.
-- `03_Deep_Learning/` — Scenario 5 PyTorch ResNet-Tabular benchmark (`run_scenario5_dl.py`), evaluation charts/CSV (`outputs_scenario5/`), and saved `.pt` model weights (`saved_models/`).
+- `01_Data_Processing/` - Sensor Logger ZIP-to-CSV preprocessing (`code.py`), dataset consolidation (`merge_master.py`), cleaned activity CSVs, and `Zainab_Private_Dataset.csv`.
+- `02_ML_Testing/` - Stage 1 baseline evaluation (`run_team_model_stage1.py`), Scenario 4 Cross-User LOUO experiments (`run_scenario4_zainab.py`), private dataset, and evaluation outputs.
+- `03_Deep_Learning/` - Scenario 5 PyTorch ResNet-Tabular benchmark (`run_scenario5_dl.py`), evaluation charts/CSV (`outputs_scenario5/`), and saved `.pt` model weights (`saved_models/`).
 
 ## Scenario 5 Deep Learning Summary (ResNet-Tabular)
 | Split | Label Accuracy | Exact Subset Accuracy | Precision | Recall | Micro F1 | Train Time |
