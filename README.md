@@ -1,6 +1,8 @@
 # IoT Human Activity Recognition (HAR) — ML, DL & Crypto
 
 **Student:** Zainab Afzal  
+**Module:** CYS6002-20 — Securing the Internet of Things  
+**Kaggle Notebook:** [View Live Notebook on Kaggle](https://www.kaggle.com/code/zaynaabafzal/iot-har-ml-dl-zainab)
 **Assigned Classical ML Model:** Logistic Regression (`logistic_regression`)  
 **Assigned Experimental Scenario:** Scenario 4 — Cross-User Evaluation (Leave-One-Teammate-Out)  
 **Assigned Deep Learning Model:** ResNet-Tabular (`resnet_tabular`) — Scenario 5
